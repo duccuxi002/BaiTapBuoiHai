@@ -1,0 +1,14 @@
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\bin\Debug\net8.0\baitap_buoi2.exe
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\bin\Debug\net8.0\baitap_buoi2.deps.json
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\bin\Debug\net8.0\baitap_buoi2.runtimeconfig.json
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\bin\Debug\net8.0\baitap_buoi2.dll
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\bin\Debug\net8.0\baitap_buoi2.pdb
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\obj\Debug\net8.0\baitap_buoi2.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\obj\Debug\net8.0\baitap_buoi2.AssemblyInfoInputs.cache
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\obj\Debug\net8.0\baitap_buoi2.AssemblyInfo.cs
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\obj\Debug\net8.0\baitap_buoi2.csproj.CoreCompileInputs.cache
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\obj\Debug\net8.0\baitap_buoi2.dll
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\obj\Debug\net8.0\refint\baitap_buoi2.dll
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\obj\Debug\net8.0\baitap_buoi2.pdb
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\obj\Debug\net8.0\baitap_buoi2.genruntimeconfig.cache
+D:\C#\buoi2-bien va kieu du lieu\Baitap_buoi2\baitap_buoi2\baitap_buoi2\obj\Debug\net8.0\ref\baitap_buoi2.dll
